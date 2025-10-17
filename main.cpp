@@ -1,7 +1,7 @@
 /*
  * Book Inventory Management System
- * Author: [Your Name]
- * Date: [Current Date]
+ * Author: Dolly Warren
+ * Date: 10/17/2025
  * Purpose: Demonstrate the use of dynamic memory allocation and pointers
  *          with a vector-based inventory system for books.
  *
@@ -25,7 +25,7 @@ Book* createBookFromInput();
 
 int main() {
     std::cout << "=== Book Inventory Management System ===\n";
-    std::cout << "Using vector of Book pointers\n\n";
+    std::cout << "Using linked list of Book pointers\n\n";
 
     try {
         demonstrateInventory();

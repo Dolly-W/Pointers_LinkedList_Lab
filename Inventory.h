@@ -2,16 +2,19 @@
 #define INVENTORY_H
 
 #include "Book.h"
-#include <vector>
 #include <string>
-#include <cstddef> // For size_t
+
 
 class Inventory {
 private:
-    std::vector<Book*> books; // Vector of Book pointers...
-    //  Replace with a node structure struct/class definition
-    //  and a variable to reference the pointer to the head of your list
-    //  Remeber when the head node pointer points to nullPtr, the list is empty
+    //node structure for linked list
+    struct Node {
+        Book* data; //pointer to book object
+        Node* next; //pointer to next node in list
+        Node(Book* bookPtr) : data(bookPtr), next(nullptr) {} //constructor
+    };
+    Node* head; //pointer to first node in list
+
 
 public:
 
@@ -47,7 +50,7 @@ public:
 
     // Get the number of books
     // Pseudocode: Return the current number of elements (size) in the 'books' vector.
-    size_t getBookCount() const;
+    int getBookCount() const;
 
     // Search for a book by title
     // Pseudocode: 1. Iterate through the 'books' vector. 2. If a book's title
